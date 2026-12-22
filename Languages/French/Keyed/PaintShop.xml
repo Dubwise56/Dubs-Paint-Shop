@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DesignatorPaintTools>Outil de peinture</DesignatorPaintTools>
+  <DesignatorPaintToolsDesc>Peint les bâtiments, les vêtements et les sols</DesignatorPaintToolsDesc>
+  <PaintApparel>Peindre les vêtements</PaintApparel>
+  <PaintWalls>Peindre les murs</PaintWalls>
+  <PaintBuildings>Peindre les bâtiments</PaintBuildings>
+  <PaintDoors>Peindre les portes</PaintDoors>
+  <EraserTool>Gomme</EraserTool>
+  <EyedropperObject>Pipette d'objet</EyedropperObject>
+  <EyedropperPixel>Pipette de pixel</EyedropperPixel>
+  <PaintTerrain>Peindre les sols</PaintTerrain>
+  <EraseTerrain>Gomme pour les sols</EraseTerrain>
+  <PaintAll>Outil de peinture</PaintAll>
+  <ZoneColourTool>Colorer une zone</ZoneColourTool>
+  <CopyPalette>Copier la palette</CopyPalette>
+  <EditPalette>Modifier la palette</EditPalette>
+  <DeletePalette>Supprimer la palette</DeletePalette>
+  <ClearDesTool>Annuler les ordres de peinture</ClearDesTool>
+  <DPS_Drag>Glisser</DPS_Drag>
+  <DPS_Wiki>Wiki de Paint Shop</DPS_Wiki>
+  <DPS_Discord>Discord de Dubs Mods</DPS_Discord>
+  <DPS_TintBeds>Teinter les draps (maintenez Ctrl pour peindre)</DPS_TintBeds>
+  <DPS_JobMode>Peinture par les colons</DPS_JobMode>
+  <DPS_LimitToOrders>Limiter l'outil de peinture au menu Ordres</DPS_LimitToOrders>
+  <DPS_MainButton>Afficher l'outil de peinture dans la barre du bas</DPS_MainButton>
+  <DPS_Current>Actuel</DPS_Current>
+  <DPS_Palettes>Palettes</DPS_Palettes>
+  <DPS_SaveChanges>Enregistrer les modifications</DPS_SaveChanges>
+  <DPS_Tools>Outils</DPS_Tools>
+</LanguageData>

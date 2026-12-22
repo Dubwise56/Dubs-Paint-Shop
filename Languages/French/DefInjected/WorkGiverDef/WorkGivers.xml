@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DPSPaintThings.label>peindre des objets</DPSPaintThings.label>
+  <DPSPaintThings.verb>peindre</DPSPaintThings.verb>
+  <DPSPaintThings.gerund>peint</DPSPaintThings.gerund>
+  <DPSPaintFloors.label>peindre les sols</DPSPaintFloors.label>
+  <DPSPaintFloors.verb>peindre</DPSPaintFloors.verb>
+  <DPSPaintFloors.gerund>peint</DPSPaintFloors.gerund>
+  <DPSStripPaint.label>décaper</DPSStripPaint.label>
+  <DPSStripPaint.verb>décaper</DPSStripPaint.verb>
+  <DPSStripPaint.gerund>décape</DPSStripPaint.gerund>
+</LanguageData>
